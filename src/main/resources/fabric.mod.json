@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "triggerbot",
+  "version": "${version}",
+  "name": "TriggerBot",
+  "description": "Client-side trigger bot with smart crit logic.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.triggerbot.TriggerBotClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
